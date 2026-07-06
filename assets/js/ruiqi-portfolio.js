@@ -4,7 +4,11 @@
   var revealItems = Array.prototype.slice.call(document.querySelectorAll("[data-reveal]"));
   var sections = navLinks
     .map(function (link) {
-      var target = document.querySelector(link.getAttribute("href"));
+      var href = link.getAttribute("href");
+      if (!href || href.charAt(0) !== "#") {
+        return null;
+      }
+      var target = document.querySelector(href);
       return target ? { link: link, target: target } : null;
     })
     .filter(Boolean);
