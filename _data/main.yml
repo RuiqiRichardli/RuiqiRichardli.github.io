@@ -1,9 +1,9 @@
 
 
-image: /assets/images/profile photo.jpg
+image: /assets/images/ruiqi-regional-integration-presentation.jpg
 name: Ruiqi Li
-profession: A future business analyst
-email: R342li@uwaterloo.ca 
+profession: People Operations, Strategy & Python Analytics
+email: r342li@uwaterloo.ca 
 
 
 color-scheme: orange
@@ -34,7 +34,7 @@ menu:
 social:
   medium:
        icon: fa-medium
-       link: https://medium.com/@gongkenaihuan
+       link: https://medium.com/@gongkenaihuan/followers
 
   instagram:
       icon: fa-instagram
@@ -51,33 +51,29 @@ social:
 
 
 expertise:
-  - title: Souring
-    level: 70
-    color: rgb(247, 205, 182)
+  - title: HR Operations
+    level: 94
+    color: rgb(184, 255, 55)
 
-  - title: R studio
-    level: 60
-    color: rgb(113, 178, 222)
-
-  - title: Excel
+  - title: HRIS & Process Design
     level: 90
+    color: rgb(47, 123, 255)
+
+  - title: Compliance & Risk
+    level: 88
+    color: rgb(255, 91, 78)
+
+  - title: Executive Communication
+    level: 92
+    color: rgb(245, 200, 75)
+
+  - title: Business Analytics
+    level: 82
     color: rgb(80, 185, 185)
 
-  - title: MySQL
-    level: 60
-    color: rgb(124, 142, 222)
-
-  - title: Power BI
-    level: 75
-    color: rgb(160, 158, 158)
-
-  - title: Tableau
-    level: 80
+  - title: Bilingual Strategy
+    level: 90
     color: rgb(112, 195, 148)
-
-  - title: Lightroom
-    level: 70
-    color: rgb(230, 133, 172)
 
 
     
