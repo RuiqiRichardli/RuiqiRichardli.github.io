@@ -21,6 +21,9 @@
   }
 
   function syncNav() {
+    if (!sections.length) {
+      return;
+    }
     var current = sections[0];
     sections.forEach(function (item) {
       if (item.target.getBoundingClientRect().top <= 140) {
